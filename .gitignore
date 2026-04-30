@@ -1,0 +1,5 @@
+# Ignore Jupyter's hidden folders
+.ipynb_checkpoints
+
+# Ignore all data in the data folder
+data
